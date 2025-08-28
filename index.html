@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lú Butti Animações</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300;400;500;600;700&family=Baloo+2:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- Header -->
+    <header class="header" id="header">
+      <div class="container">
+        <div class="nav-wrapper">
+          <!-- Logo -->
+          <div class="logo">
+           
+            <h1>Lú Butti</h1>
+          </div>
+
+          <!-- Desktop Navigation -->
+          <nav class="nav-desktop">
+            <a href="#inicio" class="nav-link">Início</a>
+            <a href="#opcoes-festa" class="nav-link">Opções para Festa</a>
+            <a href="#sobre" class="nav-link">Sobre</a>
+            <button class="btn-contact" onclick="openWhatsApp()">
+              <i class="fas fa-phone"></i>
+              Contato
+            </button>
+            <button class="theme-toggle" id="themeToggle">trocar cor</button>
+          </nav>
+
+          <!-- Mobile Menu -->
+          <div class="mobile-controls">
+            <button class="theme-toggle mobile" id="themeToggleMobile">
+              trocar cor
+            </button>
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+              <i class="fas fa-bars" id="menuIcon"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- Mobile Navigation -->
+        <nav class="nav-mobile" id="navMobile">
+          <a href="#inicio" class="nav-link-mobile">Início</a>
+          <a href="#opcoes-festa" class="nav-link-mobile">Opções para Festa</a>
+          <a href="#sobre" class="nav-link-mobile">Sobre</a>
+          <button class="btn-contact mobile" onclick="openWhatsApp()">
+            <i class="fas fa-phone"></i>
+            Contato
+          </button>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="hero">
+      <div class="container">
+        <div class="hero-content">
+          <h1 class="hero-title">
+            <span class="gradient-text">Lú Butti</span>
+            <br />
+            Animações
+          </h1>
+          <p class="hero-subtitle">
+            Transformamos sua festa em uma experiência mágica e inesquecível
+            para as crianças
+          </p>
+          <div class="hero-buttons">
+            <button
+              class="btn-primary"
+              onclick="scrollToSection('opcoes-festa')"
+            >
+              Ver Opções de Festa
+            </button>
+            <button class="btn-secondary" onclick="openWhatsApp()">
+              <i class="fas fa-phone"></i>
+              Fale Conosco
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Party Options Section -->
+    <section id="opcoes-festa" class="party-options">
+      <div class="container">
+        <div class="section-header">
+          <h2>Opções Para Festa</h2>
+          <p>Escolha a opção perfeita para tornar sua festa única e especial</p>
+        </div>
+
+        <div class="cards-grid">
+          <!-- Card 1 -->
+          <div class="card" onclick="openModal(1)">
+            <div class="card-image">
+              <img src="imagnes/carasengras.jpeg" alt="Festa Infantil Completa" />
+              <div class="card-overlay"></div>
+            </div>
+            <div class="card-content">
+              <h3>Festa Infantil Completa</h3>
+              <p>
+                Animação completa com brincadeiras, música e diversão garantida
+                para crianças de todas as idades.
+              </p>
+              <button class="btn-card">Saiba Mais</button>
+            </div>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="card" onclick="openModal(3)">
+            <div class="card-image">
+              <img src="imagnes/iron-man.png" alt="Personagens Temáticos" />
+              <div class="card-overlay"></div>
+            </div>
+            <div class="card-content">
+              <h3>Personagens Temáticos</h3>
+              <p>
+                Seus personagens favoritos ganham vida na sua festa com
+                fantasias profissionais e animação temática.
+              </p>
+              <button class="btn-card">Saiba Mais</button>
+            </div>
+          </div>
+
+          <!-- Card 4 -->
+          <div class="card" onclick="openModal(4)">
+            <div class="card-image">
+              <img src="imagnes/massinha.jpeg" alt="Oficinas Criativas" />
+              <div class="card-overlay"></div>
+            </div>
+            <div class="card-content">
+              <h3>Oficinas Criativas</h3>
+              <p>
+                Atividades educativas e divertidas como pintura facial, slime, e
+                artesanato para estimular a criatividade.
+              </p>
+              <button class="btn-card">Saiba Mais</button>
+            </div>
+          </div>
+
+          <!-- Card 5 -->
+          <div class="card" onclick="openModal(5)">
+            <div class="card-image">
+              <img src="imagnes/penteado_crianca.png" alt="Penteados Infantis" />
+              <div class="card-overlay"></div>
+            </div>
+            <div class="card-content">
+              <h3>Penteados Infantis</h3>
+              <p>
+                Oferecemos um mini salão de penteados para as crianças, com
+                opções criativas e rápidas que incluem tranças, aplicação de
+                glitter colorido, sprays neon e acessórios delicados.
+              </p>
+              <button class="btn-card">Saiba Mais</button>
+            </div>
+          </div>
+
+          <!-- Card 6 -->
+          <div class="card" onclick="openModal(6)">
+            <div class="card-image">
+              <img src="imagnes/arco_de_baloes.jpeg" alt="Decoração com Arco de Balões" />
+              <div class="card-overlay"></div>
+            </div>
+            <div class="card-content">
+              <h3>Decoração com Arco de Balões</h3>
+              <p>
+                A decoração com arcos de balões cria um ambiente colorido e
+                temático, combinando perfeitamente com o estilo da festa.
+              </p>
+              <button class="btn-card">Saiba Mais</button>
+            </div>
+          </div>
+
+          <!-- Card 7 -->
+          <div class="card" onclick="openModal(7)">
+            <div class="card-image">
+              <img src="imagnes/bolinho.png" alt="Bolos Caseiros " />
+              <div class="card-overlay"></div>
+            </div>
+            <div class="card-content">
+              <h3>Bolos Caseiros </h3>
+              <p>
+                Nossos bolos caseiros são feitos com muito carinho, utilizando
+                receitas tradicionais e ingredientes de qualidade.
+              </p>
+              <button class="btn-card">Saiba Mais</button>
+            </div>
+          </div>
+
+
+
+
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="sobre" class="about">
+      <div class="container">
+        <div class="about-content">
+          <h2>Sobre Nós</h2>
+          <div class="about-text">
+            <p>
+              Luciana é pedagoga e atua há mais de 17 anos no mercado de
+              animação e eventos infantis, sempre com muito carinho,
+              responsabilidade e dedicação. Apaixonada pelo universo infantil,
+              uniu sua formação em Pedagogia à prática da recreação, criando
+              experiências lúdicas, seguras e inesquecíveis para as crianças.
+            </p>
+            <p>
+              Fundadora da Lú Butti Animações e Eventos, Luciana lidera uma
+              equipe preparada para transformar festas em momentos únicos, com
+              serviços que vão desde animação, oficinas e personagens vivos até
+              decoração com balões e penteados artísticos. O compromisso da
+              Lú Butti é oferecer alegria com afeto, profissionalismo e muita
+              criatividade.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Modal -->
+    <div class="modal" id="modal">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h3 id="modalTitle"></h3>
+          <button class="modal-close" onclick="closeModal()">
+            <i class="fas fa-times"></i>
+          </button>
+        </div>
+        <div class="modal-body">
+          <img id="modalImage" src="" alt="" />
+          <p id="modalDescription"></p>
+        </div>
+        <div class="modal-footer">
+          <button class="btn-primary" onclick="openWhatsApp()">
+            <i class="fas fa-phone"></i>
+            Contratar Agora
+          </button>
+          <button class="btn-secondary" onclick="closeModal()">Fechar</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <section id="onde-encontrar" class="social-media-section">
+      <div class="container">
+        <h2>Onde me encontrar</h2>
+        <div class="social-links">
+          <a
+            href="https://wa.me/5521974656059"
+            target="_blank"
+            class="social-link"
+          >
+            <i class="fab fa-whatsapp"></i>
+            <span>+55 21 97465-6059</span>
+          </a>
+          <a
+            href="mailto:lucianabutti9@gmail.com"
+            target="_blank"
+            class="social-link"
+          >
+            <i class="fas fa-envelope"></i>
+            <span>lucianabutti9@gmail.com</span>
+          </a>
+          <a
+            href="https://www.instagram.com/animacaolubutti?igsh=cm40dmg3bG4xZGhr"
+            target="_blank"
+            class="social-link"
+          >
+            <i class="fab fa-instagram"></i>
+            <span>Instagram</span>
+          </a>
+          <a
+            href="https://www.facebook.com/share/16rpqa5LW5/"
+            target="_blank"
+            class="social-link"
+          >
+            <i class="fab fa-facebook"></i>
+            <span>Facebook</span>
+          </a>
+        </div>
+      </div>
+    </section>
+    <footer class="footer">
+      <div class="container">
+        <p>&copy; 2025 Lú Butti Animações. Todos os direitos reservados.</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
